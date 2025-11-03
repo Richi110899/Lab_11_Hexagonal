@@ -1,0 +1,15 @@
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\bin\Debug\net9.0\Lab11_RicardoGomez.Application.deps.json
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\bin\Debug\net9.0\Lab11_RicardoGomez.Application.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\bin\Debug\net9.0\Lab11_RicardoGomez.Application.pdb
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\bin\Debug\net9.0\Lab11_RicardoGomez.Domain.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\bin\Debug\net9.0\Lab11_RicardoGomez.Domain.pdb
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.csproj.AssemblyReference.cache
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.AssemblyInfoInputs.cache
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.AssemblyInfo.cs
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.csproj.CoreCompileInputs.cache
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_Ri.B4878ACC.Up2Date
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\refint\Lab11_RicardoGomez.Application.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\Lab11_RicardoGomez.Application.pdb
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Application\obj\Debug\net9.0\ref\Lab11_RicardoGomez.Application.dll

@@ -1,0 +1,11 @@
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\bin\Debug\net9.0\Lab11_RicardoGomez.Domain.deps.json
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\bin\Debug\net9.0\Lab11_RicardoGomez.Domain.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\bin\Debug\net9.0\Lab11_RicardoGomez.Domain.pdb
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.AssemblyInfoInputs.cache
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.AssemblyInfo.cs
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\refint\Lab11_RicardoGomez.Domain.dll
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\Lab11_RicardoGomez.Domain.pdb
+C:\Users\gomez\RiderProjects\Lab11_RicardoGomez\Lab11_RicardoGomez.Domain\obj\Debug\net9.0\ref\Lab11_RicardoGomez.Domain.dll

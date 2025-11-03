@@ -1,0 +1,6 @@
+@Lab11_RicardoGomez.API_HostAddress = http://localhost:5043
+
+GET {{Lab11_RicardoGomez.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
